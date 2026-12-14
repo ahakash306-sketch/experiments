@@ -98,8 +98,7 @@
         "heroImage": "uploads/Case Study img.webp",
         "heroImagePlaceholder": "placeholder",
         "tools": [
-          "Codex",
-          "Illsutrator"
+          "Codex"
         ],
         "liveUrl": "https://ambience.itssky.co.in/",
         "codeUrl": "",
