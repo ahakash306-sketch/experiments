@@ -89,13 +89,13 @@
       "card": {
         "title": "Ambience",
         "body": "An interactive digital retreat that brings together nature, music and atmosphere to create a space that feels uniquely yours.",
-        "heroImage": "uploads/Hero (1).png",
+        "heroImage": "uploads/Hero.webp",
         "heroImagePlaceholder": "ambience",
         "heroImageType": "image"
       },
       "details": {
         "title": "A little world, tuned to your mood.",
-        "heroImage": "uploads/Case Study img (1).png",
+        "heroImage": "uploads/Case Study img.webp",
         "heroImagePlaceholder": "placeholder",
         "tools": [
           "Codex",
