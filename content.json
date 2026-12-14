@@ -83,6 +83,50 @@
           }
         ]
       }
+    },
+    {
+      "id": "ambience",
+      "card": {
+        "title": "Ambience",
+        "body": "An interactive digital retreat that brings together nature, music and atmosphere to create a space that feels uniquely yours.",
+        "heroImage": "uploads/Hero (1).png",
+        "heroImagePlaceholder": "ambience",
+        "heroImageType": "image"
+      },
+      "details": {
+        "title": "A little world, tuned to your mood.",
+        "heroImage": "uploads/Case Study img (1).png",
+        "heroImagePlaceholder": "placeholder",
+        "tools": [
+          "Codex",
+          "Illsutrator"
+        ],
+        "liveUrl": "https://ambience.itssky.co.in/",
+        "codeUrl": "",
+        "collaborators": [],
+        "blocks": [
+          {
+            "id": "blk1-mxmv0vha",
+            "type": "text",
+            "html": "<h2 data-pm-slice=\"1 1 []\">The idea</h2><p>Sometimes, all you need is a quiet corner, a little rain and your favourite music.</p><p>Ambience started as a fun exploration of how digital experiences could recreate the feeling of being somewhere else. A desk tucked away in a forest, where the weather, time and music are entirely yours to control.</p><p>There's no particular goal, task or destination. It's simply a space to exist in.</p>"
+          },
+          {
+            "id": "blk2-mxmv1lg0",
+            "type": "text",
+            "html": "<h2 data-pm-slice=\"1 1 []\">The experience</h2><p>Ambience lets you shape your surroundings to match your mood. Watch the forest transform throughout the day, change the weather, or pair the environment with your favourite soundtrack.</p><ul data-spread=\"false\"><li><p><strong>Time of day:</strong> Experience the forest at different hours.</p></li><li><p><strong>Weather:</strong> Change the atmosphere to suit your mood.</p></li><li><p><strong>Music:</strong> Choose from the available tracks or bring your own YouTube playlist.</p></li><li><p><strong>Immersion:</strong> Bring sound and scenery together into a personal digital retreat.</p></li></ul><h2></h2>"
+          },
+          {
+            "id": "blk3-mxmv231c",
+            "type": "text",
+            "html": "<h2 data-pm-slice=\"1 1 []\">Beyond functionality</h2><p>As designers, we often build experiences around solving problems, improving efficiency or helping people accomplish something.</p><p>Ambience explores the opposite. What if an interface didn't demand anything from you? What if its purpose was simply to make you feel something?</p><h2></h2>"
+          },
+          {
+            "id": "blk4-mxmv2h6l",
+            "type": "text",
+            "html": "<p data-pm-slice=\"1 1 []\">Ambience isn't trying to reinvent productivity or solve a complex problem. It's a small creative experiment in atmosphere, interaction and emotional design.</p><p>Something I built out of curiosity, and simply because it was fun.</p><p><strong>Find your atmosphere.</strong></p>"
+          }
+        ]
+      }
     }
   ]
 }
